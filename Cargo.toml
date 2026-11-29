@@ -19,8 +19,8 @@ ipc = ["dep:tauri", "k7s-core/tauri"]
 [dependencies]
 # tauri stays off by default; the `ipc` feature turns on both the wrappers
 # and k7s-core's tauri support, keeping the web (musl) binary tauri-free.
-k7s-core = { git = "https://github.com/yi-nology/k7s-core.git", default-features = false }
-k7s-deps = { git = "https://github.com/yi-nology/k7s-deps.git" }
+k7s-core = { git = "https://github.com/kube-mate/k7s-core.git", default-features = false }
+k7s-deps = { git = "https://github.com/kube-mate/k7s-deps.git" }
 tauri = { version = "2", features = [], optional = true }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
